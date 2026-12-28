@@ -1,0 +1,8 @@
+*~
+*.bak
+*.swp
+*.iml
+target/
+build/
+.idea/
+venv/
